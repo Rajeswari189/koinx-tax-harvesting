@@ -1,0 +1,17 @@
+[
+  {
+    "coin": "ETH",
+    "coinName": "Ethereum",
+    "currentPrice": 216182,
+    "totalHolding": 1,
+    "averageBuyPrice": 200000,
+    "stcg": {
+      "balance": 1,
+      "gain": 1000
+    },
+    "ltcg": {
+      "balance": 0,
+      "gain": 0
+    }
+  }
+]
